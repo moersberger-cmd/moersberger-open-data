@@ -1,0 +1,70 @@
+{
+  "name": "moersberger-open-data",
+  "title": "MoersbergerIT Offene Referenz-Datensätze (DE/EU, CC BY 4.0)",
+  "description": "Geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Passbild-Maße (46 Länder), IBAN-Formate (89 Länder), Sozialversicherungs-Rechengrößen 2026/2027, E-Rechnung-Fristen DE/EU, Abwasserrohr-Gefälle (DIN 1986-100) und Bundesbank-Kautionszinsen seit 1983.",
+  "homepage": "https://www.moersbergerit.de/rechner-einbetten.html#offene-daten",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Marvin Mörsberger (MoersbergerIT)",
+      "role": "author",
+      "path": "https://www.moersbergerit.de/ueber-mich.html"
+    }
+  ],
+  "resources": [
+    {
+      "name": "passbild-masse-laender",
+      "path": "data/passbild-masse-laender.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Passbild-Maße weltweit (46 Länder)",
+      "homepage": "https://www.moersbergerit.de/passbild-masse/"
+    },
+    {
+      "name": "iban-formate-laender",
+      "path": "data/iban-formate-laender.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "IBAN-Formate weltweit (89 Länder)",
+      "homepage": "https://www.moersbergerit.de/iban-formate/"
+    },
+    {
+      "name": "sozialversicherung-rechengroessen-2026-2027",
+      "path": "data/sozialversicherung-rechengroessen-2026-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Sozialversicherungs-Rechengrößen Deutschland 2026 & 2027",
+      "homepage": "https://www.moersbergerit.de/brutto-netto-rechner/"
+    },
+    {
+      "name": "e-rechnung-fristen-de-eu",
+      "path": "data/e-rechnung-fristen-de-eu.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "E-Rechnung-Fristen Deutschland & EU (EN 16931)",
+      "homepage": "https://www.moersbergerit.de/artikel-e-rechnung-pflicht-2027.html"
+    },
+    {
+      "name": "abwasserrohr-gefaelle-din-1986-100",
+      "path": "data/abwasserrohr-gefaelle-din-1986-100.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Abwasserrohr-Gefälle nach DIN 1986-100 / DIN EN 12056-2",
+      "homepage": "https://www.moersbergerit.de/abwasser-gefaelle-rechner/"
+    },
+    {
+      "name": "kautionszinsen-bundesbank-reihe",
+      "path": "data/kautionszinsen-bundesbank-reihe.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Bundesbank-Kautionszinsen-Reihe seit 1983 (524 Monate)",
+      "homepage": "https://www.moersbergerit.de/kautionszinsen-rechner/"
+    }
+  ]
+}

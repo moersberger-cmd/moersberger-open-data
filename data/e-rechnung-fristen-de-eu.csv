@@ -1,0 +1,10 @@
+land;bereich;stichtag;pflicht;ausnahme_oder_grenze;rechtsgrundlage;stand
+Deutschland;B2B Inland Empfang;2025-01-01;Empfangspflicht für strukturierte E-Rechnungen (EN 16931);Gilt für alle inländischen Unternehmen inkl. Kleinunternehmer;§ 14 Abs. 1 UStG (Wachstumschancengesetz);2026-12-09
+Deutschland;B2B Inland Versand (>800.000 EUR);2027-01-01;Versandpflicht für E-Rechnungen nach EN 16931;Unternehmen mit Vorjahresumsatz 2026 über 800.000 EUR;§ 27 Abs. 38 Satz 1 Nr. 2 UStG;2026-12-09
+Deutschland;B2B Inland Versand (<=800.000 EUR);2028-01-01;Versandpflicht für alle übrigen B2B-Unternehmen;Übergangsfrist bis 31.12.2027 (PDF mit Zustimmung);§ 27 Abs. 38 Satz 1 Nr. 2 UStG;2026-12-09
+Deutschland;B2B EDI-Verfahren;2028-01-01;Nur noch EN-16931-kompatible EDI-Verfahren zulässig;Alte EDI-Verfahren noch bis 31.12.2027 mit Zustimmung;§ 27 Abs. 38 Satz 1 Nr. 3 UStG;2026-12-09
+Deutschland;Kleinunternehmer;dauerhaft;Vom Versand dauerhaft befreit (Empfang bleibt Pflicht);§ 19 UStG Kleinunternehmerregelung;§ 34a UStDV;2026-12-09
+Belgien;B2B Inland;2026-01-01;Pflicht zum strukturierten E-Rechnungsaustausch (Peppol BIS);Gilt für umsatzsteuerpflichtige Unternehmen;Belgisches Gesetz vom 06.02.2024;2026-12-09
+Frankreich;B2B Empfang & Großunternehmen;2026-09-01;Empfangspflicht alle Unternehmen, Versandpflicht Großunternehmen;KMU und Kleinstunternehmen Versand ab 01.09.2027;Loi de finances 2024 Art. 91;2026-12-09
+Polen;B2B KSeF;2026-02-01;Start KSeF für Großunternehmen (>200 Mio. PLN), Rest ab 01.04.2026;Kleinstrechnungen Übergangsregeln bis Ende 2026;Polnisches USt-Gesetz (KSeF);2026-12-09
+EU-weit;B2B grenzüberschreitend (ViDA);2030-07-01;EU-weite E-Rechnungspflicht und digitales Meldesystem für innergemeinschaftliche Umsätze;Beschlossen im Rahmen von VAT in the Digital Age (ViDA);Richtlinie (EU) 2025/516 (ViDA);2026-12-09
