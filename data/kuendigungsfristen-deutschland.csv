@@ -1,0 +1,11 @@
+vertragsart,kuendigungsfrist,erstlaufzeit_max,verlaengerung_danach,rechtsgrundlage,hinweis
+"Verbraucher-Dauerschuldvertrag (z. B. Fitness, Streaming, Hosting)",max. 1 Monat,24 Monate,"unbestimmte Zeit, monatlich kündbar",§ 309 Nr. 9 BGB,Gilt für Verträge ab 01.03.2022 (Gesetz für faire Verbraucherverträge)
+"Telekommunikation (Mobilfunk, Internet, Festnetz)",1 Monat,24 Monate,"unbestimmte Zeit, 1 Monat Frist",§ 56 Abs. 3 TKG,Gilt auch für Altverträge nach Ablauf der Mindestlaufzeit
+Wohnraummietvertrag (Kündigung durch Mieter),3 Monate zum Monatsende,unbefristet (Kündigungsverzicht max. 4 J.),-,§ 573c Abs. 1 BGB,Zugang spätestens am 3. Werktag eines Monats für Ablauf des übernächsten Monats
+"Wohnraummietvertrag (Kündigung durch Vermieter, < 5 J. Mietdauer)",3 Monate zum Monatsende,-,-,§ 573c Abs. 1 BGB,Berechtigtes Interesse nach § 573 BGB erforderlich
+"Wohnraummietvertrag (Kündigung durch Vermieter, 5–8 J. Mietdauer)",6 Monate zum Monatsende,-,-,§ 573c Abs. 1 BGB,Verlängerung gilt nur zugunsten des Mieters
+"Wohnraummietvertrag (Kündigung durch Vermieter, > 8 J. Mietdauer)",9 Monate zum Monatsende,-,-,§ 573c Abs. 1 BGB,Verlängerung gilt nur zugunsten des Mieters
+Arbeitsverhältnis Grundfrist (Probezeit max. 6 Monate),2 Wochen zu jedem Tag,6 Monate,-,§ 622 Abs. 3 BGB,Tarifvertrag kann abweichende Fristen regeln
+Arbeitsverhältnis Grundfrist (nach Probezeit),4 Wochen zum 15. oder Monatsende,-,-,§ 622 Abs. 1 BGB,Arbeitgeberfristen verlängern sich ab 2 Jahren Betriebszugehörigkeit (§ 622 Abs. 2 BGB)
+"Versicherungsvertrag (z. B. Kfz, Haftpflicht, Hausrat)",1 bis 3 Monate zum Ablauf,i. d. R. 1–3 Jahre,1 Jahr stillschweigend,§ 11 Abs. 3 VVG,Bei Kfz-Versicherung häufig Stichtag 30.11. für Jahreswechsel
+"B2B-Geschäftsverträge (Software-Abos, Leasing, Wartung)",frei vereinbar (AGB prüfen),frei vereinbar,automatische Verlängerung möglich,§ 310 Abs. 1 BGB,§ 309 Nr. 9 BGB gilt im B2B-Verkehr nicht direkt; Einzelvertrag maßgeblich

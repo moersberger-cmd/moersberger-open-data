@@ -1,0 +1,22 @@
+nr,schluessel_code,kostenart,umlagefaehig,standard_verteilerschluessel,heizkostenv,rechtsgrundlage,hinweis
+1,grundsteuer,Laufende öffentliche Lasten des Grundstücks (Grundsteuer),ja,wohnflaeche,nein,§ 2 Nr. 1 BetrKV,Ohne Nachzahlungen aus früheren Jahren ohne Verschulden des Mieters
+2,wasser,"Wasserversorgung (Kaltwasser, Zählermiete, Eichung)",ja,verbrauch,nein,§ 2 Nr. 2 BetrKV,Ohne Reparaturen an Leitungen
+3,abwasser,Entwässerung (Schmutz- und Niederschlagswasser),ja,verbrauch,nein,§ 2 Nr. 3 BetrKV,Meist gekoppelt an Frischwasserverbrauch oder Fläche
+4,heizung,"Heizung (Brennstoff, Betriebsstrom, Wartung, Messung)",ja,verbrauch,ja,§ 2 Nr. 4 BetrKV; HeizkostenV,"50–70 % Verbrauch, 30–50 % Grundfläche nach §§ 7, 8 HeizkostenV"
+5,warmwasser,Warmwasserversorgung (zentral oder verbunden),ja,verbrauch,ja,§ 2 Nr. 5 BetrKV; § 9 HeizkostenV,Bei verbundener Anlage Wärmemenge nach § 9 HeizkostenV trennen
+6,verbunden,Verbundene Heizungs- und Warmwasserversorgungsanlagen,ja,verbrauch,ja,§ 2 Nr. 6 BetrKV,Aufteilung gemäß § 9 HeizkostenV
+7,aufzug,"Personen- oder Lastenaufzug (Strom, Wartung, Prüfung)",ja,wohnflaeche,nein,§ 2 Nr. 7 BetrKV,Ohne Vollwartungs-Reparaturanteil
+8,strassenreinigung,Straßenreinigung und Müllbeseitigung,ja,personen,nein,§ 2 Nr. 8 BetrKV,Müll häufig nach Personen oder Wohnfläche laut Mietvertrag
+9,hausreinigung,Gebäudereinigung und Ungezieferbekämpfung,ja,wohnflaeche,nein,§ 2 Nr. 9 BetrKV,Nur laufende Reinigung von Gemeinschaftsflächen
+10,gartenpflege,"Gartenpflege (Rasen, Schnitt, Spielplatzpflege)",ja,wohnflaeche,nein,§ 2 Nr. 10 BetrKV,Keine Neuanlage eines Gartens
+11,allgemeinstrom,"Beleuchtung (Außen-, Treppenhaus-, Kellerstrom)",ja,wohnflaeche,nein,§ 2 Nr. 11 BetrKV,Nur Gemeinschaftsbeleuchtung
+12,schornsteinfeger,Schornsteinreinigung und Immissionsmessung,ja,wohnflaeche,nein,§ 2 Nr. 12 BetrKV,Soweit nicht bereits unter Heizung abgerechnet
+13,versicherung,"Sach- und Haftpflichtversicherung (Gebäude, Glas, Öltank)",ja,wohnflaeche,nein,§ 2 Nr. 13 BetrKV,Keine Rechtsschutz- oder Mietausfallversicherung
+14,hausmeister,Hauswart / Hausmeister,ja,wohnflaeche,nein,§ 2 Nr. 14 BetrKV,Verwaltungs- und Instandhaltungsanteil herausrechnen
+15,antenne_kabel,Gemeinschaftsantenne / Breitbandnetz (Übergangsrecht beachten),eingeschraenkt,einheiten,nein,§ 2 Nr. 15 BetrKV; TKG,Nebenkostenprivileg für TV-Kabelgebühren seit 01.07.2024 entfallen
+16,waeschepflege,Einrichtungen für die Wäschepflege,ja,wohnflaeche,nein,§ 2 Nr. 16 BetrKV,"Gemeinschaftswaschmaschinen (Strom, Wartung)"
+17,sonstige,"Sonstige Betriebskosten (z. B. Rauchmelder-Wartung, Dachrinnen)",ja,wohnflaeche,nein,§ 2 Nr. 17 BetrKV,Müssen im Mietvertrag ausdrücklich benannt sein
+-,verwaltung,"Verwaltungskosten (Hausverwaltung, Steuerberater, Bankgebühren)",nein,-,nein,§ 1 Abs. 2 Nr. 1 BetrKV,Trägt der Vermieter selbst
+-,instandhaltung,"Instandhaltung, Instandsetzung, Reparaturen, Rücklagen",nein,-,nein,§ 1 Abs. 2 Nr. 2 BetrKV,Trägt der Vermieter selbst
+-,leerstand,Leerstandskosten und Mietausfall,nein,-,nein,§ 556 Abs. 1 BGB,Keine Umlegung auf verbleibende Mieter
+-,zwischenablesung,Nutzerwechsel- / Zwischenablesungsgebühr,nein,-,nein,BGH VIII ZR 19/07; § 556 BGB,"Verwaltungskosten, sofern nicht wirksam abweichend geregelt"

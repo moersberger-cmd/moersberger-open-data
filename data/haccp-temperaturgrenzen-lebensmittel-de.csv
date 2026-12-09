@@ -1,0 +1,9 @@
+kategorie,sollbereich_c,max_oder_min,norm_oder_quelle,hinweis
+Tiefkühlkost (Lagerung),<= -18,Maximalwert,DIN 10508 / TLMV,Kurzzeitige Schwankungen beim Abtauen dokumentieren
+Frischer Fisch / Krustentiere (auf Eis),0 bis +2,Bereich,VO (EG) Nr. 853/2004 / DIN 10508,Schmelzeistemperatur
+Hackfleisch / Fleischzubereitungen,<= +2,Maximalwert,VO (EG) Nr. 853/2004 / DIN 10508,"Besonders sensibel, tägliche Kontrolle"
+Geflügelfleisch (frisch),<= +4,Maximalwert,VO (EG) Nr. 853/2004 / DIN 10508,Getrennt von verzehrfertigen Speisen lagern
+"Frischfleisch (Rind, Schwein)",<= +7,Maximalwert,VO (EG) Nr. 853/2004 / DIN 10508,Allgemeine Kühlung
+Molkereiprodukte / Feinkost / Aufschnitt,<= +7,Maximalwert,DIN 10508,Herstellerangabe auf Verpackung hat Vorrang
+Heißhaltung (Ausgabe von Speisen),>= +65,Minimalwert,DIN 10508 / BfR,Max. 3 Stunden Heißhaltezeit als Orientierung; unter 65 °C Keimwachstum möglich
+Durcherhitzung (Kerntemperatur Geflügel/Hack),>= +70,Minimalwert (mind. 2 Min.),BfR-Empfehlung,Verhindert Salmonellen und Campylobacter

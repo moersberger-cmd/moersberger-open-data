@@ -1,7 +1,7 @@
 {
   "name": "moersberger-open-data",
   "title": "MoersbergerIT Offene Referenz-Datensätze (DE/EU, CC BY 4.0)",
-  "description": "Geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Passbild-Maße (46 Länder), IBAN-Formate (89 Länder), Sozialversicherungs-Rechengrößen 2026/2027, E-Rechnung-Fristen DE/EU, Abwasserrohr-Gefälle (DIN 1986-100) und Bundesbank-Kautionszinsen seit 1983.",
+  "description": "19 geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Sozialversicherung, BetrKV, ArbZG, Kündigungs- & Widerspruchsfristen, Pflegeleistungen SGB XI, Bau-Prüfprotokolle, HACCP, Druckdaten, EU-Vergabeschwellenwerte, E-Rechnung, IBAN, Passbild, QR, GiroCode, IPv4-CIDR und IANA-Ports.",
   "homepage": "https://www.moersbergerit.de/rechner-einbetten.html#offene-daten",
   "licenses": [
     {
@@ -65,6 +65,110 @@
       "mediatype": "text/csv",
       "title": "Bundesbank-Kautionszinsen-Reihe seit 1983 (524 Monate)",
       "homepage": "https://www.moersbergerit.de/kautionszinsen-rechner/"
+    },
+    {
+      "name": "epc-girocode-069-12-felder",
+      "path": "data/epc-girocode-069-12-felder.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "EPC069-12 GiroCode-Felder (SEPA-QR V3.1)",
+      "homepage": "https://www.moersbergerit.de/girocode-generator/"
+    },
+    {
+      "name": "qr-code-mindestgroesse-iso-18004",
+      "path": "data/qr-code-mindestgroesse-iso-18004.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "QR-Code Mindestgrößen nach ISO/IEC 18004",
+      "homepage": "https://www.moersbergerit.de/qr-code-groesse/"
+    },
+    {
+      "name": "ipv4-subnetze-cidr-rfc-4632",
+      "path": "data/ipv4-subnetze-cidr-rfc-4632.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "IPv4-CIDR-Subnetze (/8 bis /32 nach RFC 4632)",
+      "homepage": "https://www.moersbergerit.de/subnetz-rechner/"
+    },
+    {
+      "name": "iana-standardports-web-mail-netzwerk",
+      "path": "data/iana-standardports-web-mail-netzwerk.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "IANA-Standardports für Web, E-Mail und Netzwerk",
+      "homepage": "https://www.moersbergerit.de/portnummern/"
+    },
+    {
+      "name": "arbzg-arbeitszeit-pausen-ruhezeit-de",
+      "path": "data/arbzg-arbeitszeit-pausen-ruhezeit-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Arbeitszeitgesetz (ArbZG) & JArbSchG Grenzwerte Deutschland",
+      "homepage": "https://dienstplanheld.moersbergerit.de/"
+    },
+    {
+      "name": "betrkv-betriebskosten-katalog-de",
+      "path": "data/betrkv-betriebskosten-katalog-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Betriebskosten-Katalog nach § 2 BetrKV & nicht umlagefähige Posten",
+      "homepage": "https://vermieterheld.moersbergerit.de/"
+    },
+    {
+      "name": "kuendigungsfristen-deutschland",
+      "path": "data/kuendigungsfristen-deutschland.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Gesetzliche Kündigungsfristen Deutschland (BGB, TKG, VVG)",
+      "homepage": "https://vertragsheld.moersbergerit.de/"
+    },
+    {
+      "name": "widerspruchsfristen-behoerden-de",
+      "path": "data/widerspruchsfristen-behoerden-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Widerspruchs- und Einspruchsfristen gegen Bescheide in Deutschland",
+      "homepage": "https://widerspruchheld.moersbergerit.de/"
+    },
+    {
+      "name": "pflegeleistungen-sgb-xi-2025-2026",
+      "path": "data/pflegeleistungen-sgb-xi-2025-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Pflegeleistungen SGB XI (Pflegegrad 1–5, ab 2025/2026)",
+      "homepage": "https://pflegegeld.moersbergerit.de/"
+    },
+    {
+      "name": "bau-pruefprotokolle-vor-verdeckung-din",
+      "path": "data/bau-pruefprotokolle-vor-verdeckung-din.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Baustellen-Prüfprotokolle vor Verdeckung (DIN / VOB)",
+      "homepage": "https://bauakte.moersbergerit.de/"
+    },
+    {
+      "name": "haccp-temperaturgrenzen-lebensmittel-de",
+      "path": "data/haccp-temperaturgrenzen-lebensmittel-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "HACCP-Temperaturgrenzen Lebensmittel (DIN 10508 / VO EG 853/2004)",
+      "homepage": "https://nachweisheld.moersbergerit.de/"
+    },
+    {
+      "name": "druckdaten-preflight-richtwerte",
+      "path": "data/druckdaten-preflight-richtwerte.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Druckdaten-Preflight-Richtwerte (DPI, Beschnitt, Farbraum)",
+      "homepage": "https://freigabeheld.moersbergerit.de/"
+    },
+    {
+      "name": "vergabeschwellenwerte-eu-de-2026-2027",
+      "path": "data/vergabeschwellenwerte-eu-de-2026-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "EU-Vergabeschwellenwerte 2026/2027 für öffentliche Aufträge",
+      "homepage": "https://zuschlag.moersbergerit.de/"
     }
   ]
 }

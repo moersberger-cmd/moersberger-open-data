@@ -1,0 +1,13 @@
+zeile,feldname,pflicht,max_zeichen,fester_wert_oder_format,beispiel,hinweis,grundlage,lizenz
+1,Service Tag,Pflicht,3,BCD,BCD,"Fester Kennwert für EPC-QR-Code",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+2,Version,Pflicht,3,002,002,"Version 002 (EEA: BIC optional; Version 001 verlangt BIC)",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+3,Zeichensatz,Pflicht,1,1 bis 8,1,"1 = UTF-8 (Standard); 2 = ISO 8859-1",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+4,Identifikation,Pflicht,3,SCT,SCT,"SEPA Credit Transfer",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+5,BIC,Optional,11,8 oder 11 Zeichen,COBADEFFXXX,"Im EWR bei Version 002 optional (leer zulässig)",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+6,Name des Empfängers,Pflicht,70,Freitext,Muster GmbH,"Maximal 70 Zeichen (SEPA-Zeichensatz)",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+7,IBAN des Empfängers,Pflicht,34,Elektronische IBAN ohne Leerzeichen,DE89370400440532013000,"Gültige SEPA-IBAN ohne Trennzeichen",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+8,Betrag,Optional,12,EUR + Dezimalpunkt (0.01 bis 999999999.99),EUR149.90,"Punkt als Dezimaltrennzeichen (kein Komma); leer = freier Betrag",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+9,Purpose-Code,Optional,4,4-stelliger ISO-20022-Code,CHAR,"Z. B. CHAR (Spende), SALA (Gehalt) oder leer",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+10,Strukturierte Referenz,Optional,35,ISO 11649 Creditor Reference,RF18539007547034,"Entweder Zeile 10 ODER Zeile 11 belegen (nie beide gleichzeitig)",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+11,Verwendungszweck,Optional,140,Unstrukturierter Text,Rechnung 2026-1042,"Entweder Zeile 10 ODER Zeile 11 belegen (max. 140 Zeichen)",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)
+12,Hinweis an Benutzer,Optional,70,Freitext,Vielen Dank für Ihren Auftrag,"Reiner Anzeige-Hinweis, wird nicht an die Bank übertragen",EPC069-12 V3.1,CC BY 4.0 (moersbergerit.de)

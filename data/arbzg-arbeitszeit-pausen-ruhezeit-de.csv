@@ -1,0 +1,13 @@
+gruppe,regel,wert,einheit,rechtsgrundlage,hinweis
+Erwachsene,Regel-Höchstarbeitszeit je Werktag,8,Stunden,§ 3 Satz 1 ArbZG,Werktags Mo–Sa; Ausgleichszeitraum beachten
+Erwachsene,Maximale Arbeitszeit je Werktag mit Ausgleich,10,Stunden,§ 3 Satz 2 ArbZG,Innerhalb von 6 Kalendermonaten oder 24 Wochen im Schnitt max. 8 h/Werktag
+Erwachsene,Maximale Wochenarbeitszeit regulär (6-Tage-Woche),48,Stunden,§ 3 ArbZG,Im Durchschnitt über Ausgleichszeitraum
+Erwachsene,Mindestpause bei > 6 bis 9 Stunden Arbeitszeit,30,Minuten,§ 4 Satz 1 ArbZG,Aufteilbar in Zeitabschnitte von jeweils mindestens 15 Minuten
+Erwachsene,Mindestpause bei > 9 Stunden Arbeitszeit,45,Minuten,§ 4 Satz 1 ArbZG,Aufteilbar in Zeitabschnitte von jeweils mindestens 15 Minuten
+Erwachsene,Längste Beschäftigung ohne Ruhepause,6,Stunden,§ 4 Satz 3 ArbZG,Arbeitnehmer dürfen nicht länger als 6 Stunden hintereinander ohne Pause arbeiten
+Erwachsene,Ununterbrochene Ruhezeit nach Arbeitsende,11,Stunden,§ 5 Abs. 1 ArbZG,Verkürzung auf 10 h in bestimmten Branchen (§ 5 Abs. 2) mit Ausgleich möglich
+Erwachsene,Sonntags- und Feiertagsruhe Grundsatz,0,Stunden,§ 9 Abs. 1 ArbZG,"Ausnahmen nach § 10 ArbZG (z. B. Pflege, Gastronomie); mind. 15 Sonntage/Jahr frei (§ 11 Abs. 1)"
+Jugendliche (15–17 J.),Höchstarbeitszeit je Tag,8,Stunden,§ 8 Abs. 1 JArbSchG,Max. 40 Stunden je Woche und max. 5 Tage je Woche (§ 15 JArbSchG)
+Jugendliche (15–17 J.),"Mindestpause bei > 4,5 bis 6 Stunden",30,Minuten,§ 11 Abs. 1 JArbSchG,Mindestdauer je Pausenabschnitt: 15 Minuten
+Jugendliche (15–17 J.),Mindestpause bei > 6 Stunden,60,Minuten,§ 11 Abs. 1 JArbSchG,Mindestdauer je Pausenabschnitt: 15 Minuten
+Jugendliche (15–17 J.),Ununterbrochene Freizeit nach Arbeitsende,12,Stunden,§ 13 JArbSchG,"Keine Nachtarbeit zwischen 20:00 und 06:00 Uhr (§ 14 JArbSchG, Ausnahmen beachten)"

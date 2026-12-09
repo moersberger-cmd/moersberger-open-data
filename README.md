@@ -1,32 +1,62 @@
 # MoersbergerIT Open Data (CC BY 4.0)
 
-Geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU – frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und KI-Workflows unter **CC BY 4.0**.
+19 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
 
-Alle Datensätze stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rechner auf [moersbergerit.de](https://www.moersbergerit.de/rechner-einbetten.html#offene-daten) (Methodik: [So prüfen wir](https://www.moersbergerit.de/so-pruefen-wir/)).
+Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rechner auf [moersbergerit.de](https://www.moersbergerit.de/rechner-einbetten.html#offene-daten) und der Held-Web-Apps. Zur Quellenprüfung: [So prüfe ich](https://www.moersbergerit.de/so-pruefen-wir/).
 
-## Enthaltene Datensätze
+## Enthaltene Datensätze (19 CSV-Tabellen)
 
-| Datei | Inhalt | Interaktiver Rechner / Quelle |
+### Arbeit, Soziales, Recht & Verträge
+
+| Datei | Inhalt | Interaktive Anwendung / Rechner |
 |---|---|---|
-| [`data/passbild-masse-laender.csv`](data/passbild-masse-laender.csv) | Passbild- & Visum-Maße für 46 Länder (Breite, Höhe, Gesichtshöhe, Hintergrund) | [Passbild-Maße weltweit](https://www.moersbergerit.de/passbild-masse/) |
-| [`data/iban-formate-laender.csv`](data/iban-formate-laender.csv) | IBAN-Längen, Strukturmuster und SEPA-Status für 89 Länder | [IBAN-Formate weltweit](https://www.moersbergerit.de/iban-formate/) |
-| [`data/sozialversicherung-rechengroessen-2026-2027.csv`](data/sozialversicherung-rechengroessen-2026-2027.csv) | BBG KV/PV & RV/AV, JAEG, Mindestlohn (13,90 € / 14,60 €), Minijob-Grenze (603 € / 633 €) inkl. Rechtsgrundlage | [Brutto-Netto-Rechner](https://www.moersbergerit.de/brutto-netto-rechner/) · [Minijob-Rechner](https://www.moersbergerit.de/minijob-rechner/) |
+| [`data/sozialversicherung-rechengroessen-2026-2027.csv`](data/sozialversicherung-rechengroessen-2026-2027.csv) | BBG KV/PV & RV/AV, JAEG, Mindestlohn (13,90 € / 14,60 €), Minijob-Grenze (603 € / 633 €) | [Brutto-Netto-Rechner](https://www.moersbergerit.de/brutto-netto-rechner/) · [Minijob-Rechner](https://www.moersbergerit.de/minijob-rechner/) |
+| [`data/arbzg-arbeitszeit-pausen-ruhezeit-de.csv`](data/arbzg-arbeitszeit-pausen-ruhezeit-de.csv) | Arbeitszeitgesetz (§§ 3, 4, 5, 9–11 ArbZG) & Jugendarbeitsschutz (JArbSchG) | [DienstplanHeld](https://dienstplanheld.moersbergerit.de/) · [Urlaubsplaner](https://urlaubsplaner.moersbergerit.de/) |
+| [`data/kuendigungsfristen-deutschland.csv`](data/kuendigungsfristen-deutschland.csv) | Gesetzliche Kündigungsfristen DE (§ 309 Nr. 9 BGB, § 56 TKG, § 573c & § 622 BGB, § 11 VVG) | [VertragsHeld](https://vertragsheld.moersbergerit.de/) · [GewerbeHeld](https://gewerbeheld.moersbergerit.de/) |
+| [`data/widerspruchsfristen-behoerden-de.csv`](data/widerspruchsfristen-behoerden-de.csv) | Widerspruchs- und Einspruchsfristen (§ 84 SGG, § 70 VwGO, § 355 AO, § 67 OWiG, § 692 ZPO) | [WiderspruchHeld](https://widerspruchheld.moersbergerit.de/) · [AnspruchHeld](https://anspruchheld.moersbergerit.de/) |
+| [`data/pflegeleistungen-sgb-xi-2025-2026.csv`](data/pflegeleistungen-sgb-xi-2025-2026.csv) | Pflegegeld (§ 37), Sachleistung (§ 36), Entlastungsbetrag (§ 45b) und Jahresbetrag (§ 42a SGB XI) für Pflegegrad 1–5 | [Pflegegeld-Rechner](https://pflegegeld.moersbergerit.de/) · [AnspruchHeld](https://anspruchheld.moersbergerit.de/) |
+
+### Immobilien & Vermietung
+
+| Datei | Inhalt | Interaktive Anwendung / Rechner |
+|---|---|---|
+| [`data/betrkv-betriebskosten-katalog-de.csv`](data/betrkv-betriebskosten-katalog-de.csv) | Alle 17 Betriebskostenarten nach § 2 BetrKV inkl. Standard-Verteilerschlüssel + nicht umlagefähige Posten (§ 1 Abs. 2 BetrKV) | [VermieterHeld](https://vermieterheld.moersbergerit.de/) · [VerwalterHeld](https://verwalterheld.moersbergerit.de/) |
+| [`data/kautionszinsen-bundesbank-reihe.csv`](data/kautionszinsen-bundesbank-reihe.csv) | 524 Monatswerte der Deutschen Bundesbank (Spareinlagen mit 3-monatiger Kündigungsfrist nach § 551 Abs. 3 BGB, ab 1983) | [Kautionszinsen-Rechner](https://www.moersbergerit.de/kautionszinsen-rechner/) · [VermieterHeld](https://vermieterheld.moersbergerit.de/) |
+
+### Handwerk, Bau, Gewerbe & Vergabe
+
+| Datei | Inhalt | Interaktive Anwendung / Rechner |
+|---|---|---|
+| [`data/bau-pruefprotokolle-vor-verdeckung-din.csv`](data/bau-pruefprotokolle-vor-verdeckung-din.csv) | 7 standardisierte Fachprüfungen vor Verdeckung (Dichtheit, DIN VDE 0100-600, DIN 18534, CM-Messung, RLT, Brandschutz S 90, DIN 18202) | [Bauakte](https://bauakte.moersbergerit.de/) · [AuswahlHeld](https://auswahlheld.moersbergerit.de/) |
+| [`data/abwasserrohr-gefaelle-din-1986-100.csv`](data/abwasserrohr-gefaelle-din-1986-100.csv) | Mindestgefälle in %, cm/m und Verhältnis (1:DN) für DN 40 bis DN 200 (DIN 1986-100 / DIN EN 12056-2) | [Abwasser-Gefälle-Rechner](https://www.moersbergerit.de/abwasser-gefaelle-rechner/) |
+| [`data/haccp-temperaturgrenzen-lebensmittel-de.csv`](data/haccp-temperaturgrenzen-lebensmittel-de.csv) | Orientierungswerte für Kühlung, Tiefkühlung, Heißhaltung und Kerntemperaturen (DIN 10508 / VO EG 853/2004) | [NachweisHeld](https://nachweisheld.moersbergerit.de/) |
+| [`data/druckdaten-preflight-richtwerte.csv`](data/druckdaten-preflight-richtwerte.csv) | Mindest-DPI je Betrachtungsabstand, Beschnittzugabe, Sicherheitsabstand und Farbraum für Druck & Werbetechnik | [FreigabeHeld](https://freigabeheld.moersbergerit.de/) |
+| [`data/vergabeschwellenwerte-eu-de-2026-2027.csv`](data/vergabeschwellenwerte-eu-de-2026-2027.csv) | EU-Schwellenwerte 2026/2027 netto für Bau-, Liefer-, Dienstleistungsaufträge, Sektoren und Konzessionen | [Zuschlag](https://zuschlag.moersbergerit.de/) |
 | [`data/e-rechnung-fristen-de-eu.csv`](data/e-rechnung-fristen-de-eu.csv) | E-Rechnung-Stichtage nach EN 16931 (§ 14 / § 27 Abs. 38 UStG, 800.000-€-Grenze 2027, EU-ViDA) | [E-Rechnung-Pflicht 2027](https://www.moersbergerit.de/artikel-e-rechnung-pflicht-2027.html) |
-| [`data/abwasserrohr-gefaelle-din-1986-100.csv`](data/abwasserrohr-gefaelle-din-1986-100.csv) | Mindestgefälle in %, cm/m und Verhältnis (1:DN) für DN 40 bis DN 200 (DIN 1986-100 / DIN EN 12056-2) | [Abwasser-Gefälle-Rechner](https://www.moersbergerit.de/abwasser-gefaelle-rechner/) · [Abwasserrohr dimensionieren](https://www.moersbergerit.de/abwasserrohr-dimensionieren/) |
-| [`data/kautionszinsen-bundesbank-reihe.csv`](data/kautionszinsen-bundesbank-reihe.csv) | 524 Monatswerte der Deutschen Bundesbank (Spareinlagen mit 3-monatiger Kündigungsfrist nach § 551 Abs. 3 BGB, ab 1983) | [Kautionszinsen-Rechner](https://www.moersbergerit.de/kautionszinsen-rechner/) |
 
-## Einbettbare Rechner & weiterführende Fach-Apps
+### IT, Banking, Codes & Alltag
 
-- **7 werbefreie Rechner zum Einbetten (iframe, ohne Tracking):** [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html)
-- **Fach-Anwendungen aus dem gleichen Haus:**
-  - [VermieterHeld](https://vermieterheld.moersbergerit.de/) – Nebenkostenabrechnung, Kaution und Mietverwaltung
-  - [DienstplanHeld](https://dienstplanheld.moersbergerit.de/) – Schicht- und Dienstplanung mit Arbeitszeitgesetz-Prüfung
-  - [WiderspruchHeld](https://widerspruchheld.moersbergerit.de/) – Fristen und Widerspruchsschreiben gegen Bescheide
-  - [HufHeld](https://hufheld.moersbergerit.de/) – Termin- und Kundenverwaltung für Hufschmiede
+| Datei | Inhalt | Interaktive Anwendung / Rechner |
+|---|---|---|
+| [`data/iban-formate-laender.csv`](data/iban-formate-laender.csv) | IBAN-Längen, Strukturmuster und SEPA-Status für 89 Länder | [IBAN-Formate weltweit](https://www.moersbergerit.de/iban-formate/) |
+| [`data/epc-girocode-069-12-felder.csv`](data/epc-girocode-069-12-felder.csv) | Felddefinitionen des EPC-QR-Codes (GiroCode EPC069-12 V3.1) | [Girocode-Generator](https://www.moersbergerit.de/girocode-generator/) |
+| [`data/qr-code-mindestgroesse-iso-18004.csv`](data/qr-code-mindestgroesse-iso-18004.csv) | Mindest-Kantenlänge, Modulgröße und Ruhezone nach ISO/IEC 18004 | [QR-Code-Größe berechnen](https://www.moersbergerit.de/qr-code-groesse/) |
+| [`data/ipv4-subnetze-cidr-rfc-4632.csv`](data/ipv4-subnetze-cidr-rfc-4632.csv) | IPv4-CIDR-Subnetze (/8 bis /32) mit Subnetzmaske und nutzbaren Hosts nach RFC 4632 | [Subnetz-Rechner](https://www.moersbergerit.de/subnetz-rechner/) |
+| [`data/iana-standardports-web-mail-netzwerk.csv`](data/iana-standardports-web-mail-netzwerk.csv) | IANA-Standardports (TCP/UDP) für Web, E-Mail und Netzwerkdienste | [Portnummern-Suche](https://www.moersbergerit.de/portnummern/) |
+| [`data/passbild-masse-laender.csv`](data/passbild-masse-laender.csv) | Passbild- und Visum-Maße für 46 Länder (Breite, Höhe, Gesichtshöhe, Hintergrund) | [Passbild-Maße weltweit](https://www.moersbergerit.de/passbild-masse/) |
+
+## Weitere Web-Anwendungen aus dem gleichen Haus
+
+Neben den oben direkt verknüpften Rechnern betreibt MoersbergerIT folgende eigenständige Fach-Apps auf Servern in Deutschland:
+
+- **Handwerk & Betrieb:** [FertigungsHeld](https://fertigungsheld.moersbergerit.de/) (CNC-/Werkstatt-Kapazitätsplanung) · [HufHeld](https://hufheld.moersbergerit.de/) (Hufschmied-Touren & Kunden) · [ÜbergabeHeld](https://uebergabeheld.moersbergerit.de/) (Schlüssel- & Geräteübergabe) · [InventurHeld](https://inventurheld.moersbergerit.de/) (Gastro-Inventur) · [TreueHeld](https://treueheld.moersbergerit.de/) (QR-Stempelkarte)
+- **Immobilien & Alltag:** [ImmoHeld](https://immoheld.moersbergerit.de/) (Privatverkauf ohne Makler) · [TafelHeld](https://tafelheld.moersbergerit.de/) (Digitale Tafel für Schulen) · [Näher](https://naeher.moersbergerit.de/) (Gespräche zu zweit)
+- **E-Mail & Sicherheit:** [MailCheck](https://mailcheck.moersbergerit.de/) (Wegwerf-E-Mail-Prüfung mit freier JSON-API) · [DMARC-Checker](https://dmarc.moersbergerit.de/) · [SealedInbox](https://sealedinbox.eu/) (Wegwerf-Postfach & Einmal-Notiz)
+- **Einbettbare Rechner:** [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html) (7 werbefreie iframe-Rechner ohne Tracking)
 
 ## Lizenz & Zitierhinweis
 
-Alle CSV-Dateien stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Bei Verwendung genügt ein kurzer Quellenhinweis:
+Alle CSV-Dateien stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Die gesetzlichen und technischen Tabellen sind unverbindliche Orientierungshilfen und ersetzen keine Rechts-, Steuer- oder Fachberatung.
 
 ```html
 Datenquelle: <a href="https://www.moersbergerit.de/rechner-einbetten.html#offene-daten">MoersbergerIT Open Data</a> (CC BY 4.0).

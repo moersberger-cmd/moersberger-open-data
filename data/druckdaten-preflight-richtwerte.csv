@@ -1,0 +1,7 @@
+produktgruppe,betrachtungsabstand,empfohlene_dpi_min,beschnitt_mm,sicherheitsabstand_mm,farbraum_druck,hinweis
+"Visitenkarten, Flyer, Broschüren (Offset/Digital)","0,3 bis 0,5 m",300,3,3 bis 5,CMYK (ISO Coated v2 / PSO Coated v3),Bildschirmansicht (RGB) ist nicht farbverbindlich
+Plakate A3–A0 (Innenbereich),"0,5 bis 1,5 m",150 bis 300,3,5,CMYK,Schriften in Pfade umwandeln oder vollständig einbetten
+"Schilder, Alu-Dibond, Folienplot",1 bis 3 m,150,3 bis 5,10 bis 15,CMYK / Sonderfarben (CutContour),Bohrlöcher und Halterungen im Sicherheitsabstand berücksichtigen
+Fahrzeugbeschriftung / Car-Wrapping,1 bis 5 m,100 bis 150,20 bis 50,20,CMYK / Folienfarbkarte,"Sicken, Türspalte und Griffmulden vor Freigabe prüfen"
+PVC-Banner / Bauzaun / Mesh (Großformat),3 bis 10 m,72 bis 100,10 bis 30,30 bis 50,CMYK,Ösenabstand und Hohlsaum beim Textabstand freihalten
+"Textildruck (DTF, Flex, Siebdruck)","0,5 bis 2 m",300 (bei 1:1 Druckgröße),0,5,Vektor / CMYK / Pantone,Linienstärken-Minimum und Textilfarbe als Hintergrund beachten

@@ -1,0 +1,8 @@
+pruefung_id,bezeichnung,gewerk,norm_oder_regelwerk,typische_pruefwerte,folgegewerk
+druck,Dichtheitsprüfung (Heizung / Sanitär),"SHK, Fußbodenheizung, Trinkwasser",DIN EN 1264-4 / DIN EN 806-4 / ZVSHK,"Prüfmedium (Wasser/Luft), Prüfdruck, Prüfdauer, Druckabfall 0,0 bar",Estrichbau / Trockenbau
+vde,Elektro-Erstprüfung,Elektroinstallation,DIN VDE 0100-600,"Prüfgerät/Kalibrierung, Isolationswiderstand, Schleifenimpedanz Zs, RCD-Auslösezeit",Trockenbau / Putz / Inbetriebnahme
+abdichtung,Abdichtungsprüfung Nassbereich,"Abdichtung, Bad, Balkon",DIN 18534,"Abdichtungssystem, Trockenschichtdicke, Ecken/Manschetten, Trocknungszeit",Fliesenleger
+cm,CM-Feuchtemessung (Belegreife),"Estrich, Bodenbelag, Parkett",DIN 18560 / BEB-Hinweisblatt,"Estrichart (CT/CA), Messwert CM-%, Grenzwert Belegreife, Raumtemperatur/r. F.",Bodenleger / Parkettleger
+lueftung,Volumenstrom-Messung / Einregulierung,"RLT, KWL, Klima",DIN 1946-6,"Volumenstrom Soll vs. Ist (m³/h), Klappenstellung, Filterzustand",Inbetriebnahme / Bauherr
+brandschutz,Abschottungs-Nachweis,"Trockenbau, TGA, Brandschutz",DIN 4102 / abZ / aBG,"Schott-System/Zulassungsnummer, Feuerwiderstandsklasse (z. B. S 90), Kennzeichnungsschild",Trockenbau / Sachverständiger
+sicht,Sicht- und Maßprüfung,"Rohbau, Trockenbau, Putz, Maler",DIN 18202 (Toleranzen im Hochbau),"Ebenheit/Maßhaltigkeit, Anschlüsse/Fugen, Untergrund trocken und tragfähig",Ausbau / Folgegewerk
