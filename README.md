@@ -1,10 +1,10 @@
 # MoersbergerIT Open Data (CC BY 4.0)
 
-21 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
+27 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
 
-Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rechner auf [moersbergerit.de](https://www.moersbergerit.de/rechner-einbetten.html#offene-daten) und der Held-Web-Apps. Zur Quellenprüfung: [So prüfe ich](https://www.moersbergerit.de/so-pruefen-wir/).
+Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rechner auf [moersbergerit.de](https://www.moersbergerit.de/rechner-einbetten.html#offene-daten), [moersbergertools.de/daten/](https://www.moersbergertools.de/daten/) und der Held-Web-Apps. Zur Quellenprüfung: [So prüfe ich](https://www.moersbergerit.de/so-pruefen-wir/).
 
-## Enthaltene Datensätze (21 CSV-Tabellen)
+## Enthaltene Datensätze (27 CSV-Tabellen)
 
 ### Arbeit, Soziales, Recht & Verträge
 
@@ -45,6 +45,17 @@ Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rec
 | [`data/iana-standardports-web-mail-netzwerk.csv`](data/iana-standardports-web-mail-netzwerk.csv) | IANA-Standardports (TCP/UDP) für Web, E-Mail und Netzwerkdienste | [Portnummern-Suche](https://www.moersbergerit.de/portnummern/) |
 | [`data/passbild-masse-laender.csv`](data/passbild-masse-laender.csv) | Passbild- und Visum-Maße für 46 Länder (Breite, Höhe, Gesichtshöhe, Hintergrund) | [Passbild-Maße weltweit](https://www.moersbergerit.de/passbild-masse/) |
 
+### Büro, Steuern, Papierformate & Pflege (MoersbergerTools)
+
+| Datei | Inhalt | Interaktive Anwendung / Rechner |
+|---|---|---|
+| [`data/verpflegungsmehraufwand-2026-2027.csv`](data/verpflegungsmehraufwand-2026-2027.csv) | Gesetzliche Inlandspauschalen (14 € / 28 €) & Mahlzeitenkürzungen (5,60 € / 11,20 €) nach § 9 Abs. 4a EStG für 2026/2027 | [Verpflegungsmehraufwand 2026/2027](https://www.moersbergertools.de/ratgeber/verpflegungsmehraufwand-2026/) · [Reisekostenabrechnung](https://www.moersbergertools.de/reisekostenabrechnung/) |
+| [`data/aufbewahrungsfristen-deutschland.csv`](data/aufbewahrungsfristen-deutschland.csv) | Gesetzliche Aufbewahrungsfristen nach § 147 AO & § 257 HGB inkl. BEG-IV-Verkürzung auf 8 Jahre für Buchungsbelege | [Aufbewahrungsfristen-Rechner](https://www.moersbergertools.de/aufbewahrungsfristen-rechner/) |
+| [`data/erbschaftsteuer-freibetraege-steuersaetze.csv`](data/erbschaftsteuer-freibetraege-steuersaetze.csv) | Steuerklassen I–III, Freibeträge (§ 16 ErbStG), Versorgungsfreibeträge (§ 17) & Steuersatzstufen (§ 19 ErbStG) | [Erbschaftsteuer-Rechner](https://www.moersbergertools.de/erbschaftsteuer-rechner/) |
+| [`data/papierformate-din-pixel-300dpi.csv`](data/papierformate-din-pixel-300dpi.csv) | DIN-A0 bis DIN-A8 in Millimetern sowie exakte Pixelmaße bei 72, 150 und 300 DPI (DIN EN ISO 216) | [Papierformate in Pixel](https://www.moersbergertools.de/ratgeber/papierformate-in-pixel/) |
+| [`data/pflegegrad-leistungen-sgb-xi.csv`](data/pflegegrad-leistungen-sgb-xi.csv) | NBA-Punkteschwellen (§ 15 SGB XI) und monatliche Pflegeleistungen für Pflegegrad 1–5 (2026/2027) | [Pflegegrad-Rechner](https://www.moersbergertools.de/pflegegrad-rechner/) |
+| [`data/dateigroessen-limits-email-messenger.csv`](data/dateigroessen-limits-email-messenger.csv) | Aktuelle Anhangs- und Dateigrößen-Limits von 17 E-Mail-Providern und Messengern inkl. Base64-Overhead | [Dateigrößen-Limits E-Mail & Messenger](https://www.moersbergertools.de/ratgeber/dateigroessen-limits-email-messenger/) |
+
 ### Verbraucher & Produktvergleiche (MoersbergerGuide)
 
 | Datei | Inhalt | Interaktive Anwendung / Rechner |
@@ -59,8 +70,8 @@ Neben den oben direkt verknüpften Rechnern betreibt MoersbergerIT folgende eige
 - **Handwerk & Betrieb:** [FertigungsHeld](https://fertigungsheld.moersbergerit.de/) (CNC-/Werkstatt-Kapazitätsplanung) · [HufHeld](https://hufheld.moersbergerit.de/) (Hufschmied-Touren & Kunden) · [ÜbergabeHeld](https://uebergabeheld.moersbergerit.de/) (Schlüssel- & Geräteübergabe) · [InventurHeld](https://inventurheld.moersbergerit.de/) (Gastro-Inventur) · [TreueHeld](https://treueheld.moersbergerit.de/) (QR-Stempelkarte)
 - **Immobilien & Alltag:** [ImmoHeld](https://immoheld.moersbergerit.de/) (Privatverkauf ohne Makler) · [TafelHeld](https://tafelheld.moersbergerit.de/) (Digitale Tafel für Schulen) · [Näher](https://naeher.moersbergerit.de/) (Gespräche zu zweit)
 - **E-Mail & Sicherheit:** [MailCheck](https://mailcheck.moersbergerit.de/) (Wegwerf-E-Mail-Prüfung mit freier JSON-API) · [DMARC-Checker](https://dmarc.moersbergerit.de/) · [SealedInbox](https://sealedinbox.eu/) (Wegwerf-Postfach & Einmal-Notiz)
-- **Einbettbare Rechner:** [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html) (7 werbefreie iframe-Rechner ohne Tracking) · [Flakon-Rechner (Embed)](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/#einbetten-h)
-- **Produktvergleiche & Werkzeuge:** [MoersbergerGuide](https://www.moersbergerguide.de/) (Duftzwilling-Vergleiche & Preisindex) · [MoersbergerTools](https://www.moersbergertools.de/) · [MoersbergerSport](https://www.moersbergersport.de/)
+- **Einbettbare Rechner:** [moersbergertools.de/einbinden/](https://www.moersbergertools.de/einbinden/) (79 werbefreie iframe-Werkzeuge ohne Tracking) · [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html) (7 werbefreie iframe-Rechner) · [Flakon-Rechner (Embed)](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/#einbetten-h)
+- **Produktvergleiche & Werkzeuge:** [MoersbergerTools](https://www.moersbergertools.de/) ([Offene Daten](https://www.moersbergertools.de/daten/)) · [MoersbergerGuide](https://www.moersbergerguide.de/) (Duftzwilling-Vergleiche & Preisindex) · [MoersbergerSport](https://www.moersbergersport.de/)
 
 ## Lizenz & Zitierhinweis
 

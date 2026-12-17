@@ -1,7 +1,7 @@
 {
   "name": "moersberger-open-data",
   "title": "MoersbergerIT Offene Referenz-Datensätze (DE/EU, CC BY 4.0)",
-  "description": "19 geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Sozialversicherung, BetrKV, ArbZG, Kündigungs- & Widerspruchsfristen, Pflegeleistungen SGB XI, Bau-Prüfprotokolle, HACCP, Druckdaten, EU-Vergabeschwellenwerte, E-Rechnung, IBAN, Passbild, QR, GiroCode, IPv4-CIDR und IANA-Ports.",
+  "description": "27 geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Sozialversicherung, BetrKV, ArbZG, Kündigungs- & Widerspruchsfristen, Pflegeleistungen SGB XI, Bau-Prüfprotokolle, HACCP, Druckdaten, EU-Vergabeschwellenwerte, E-Rechnung, IBAN, Passbild, QR, GiroCode, IPv4-CIDR, IANA-Ports, Verpflegungsmehraufwand, Aufbewahrungsfristen, Erbschaftsteuer, DIN-Papierformate, E-Mail-Dateigrößen-Limits und Duftzwilling-Preisindex.",
   "homepage": "https://www.moersbergerit.de/rechner-einbetten.html#offene-daten",
   "licenses": [
     {
@@ -185,6 +185,54 @@
       "mediatype": "text/csv",
       "title": "Duftzwilling-Preisindex Deutschland (Mediane & Perzentile nach Marke, Händlertyp und Duftfamilie)",
       "homepage": "https://www.moersbergerguide.de/duftzwillinge/preisindex/"
+    },
+    {
+      "name": "verpflegungsmehraufwand-2026-2027",
+      "path": "data/verpflegungsmehraufwand-2026-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Verpflegungsmehraufwand Inland 2026/2027 (§ 9 Abs. 4a EStG)",
+      "homepage": "https://www.moersbergertools.de/ratgeber/verpflegungsmehraufwand-2026/"
+    },
+    {
+      "name": "aufbewahrungsfristen-deutschland",
+      "path": "data/aufbewahrungsfristen-deutschland.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Gesetzliche Aufbewahrungsfristen Deutschland (§ 147 AO, § 257 HGB, BEG IV)",
+      "homepage": "https://www.moersbergertools.de/aufbewahrungsfristen-rechner/"
+    },
+    {
+      "name": "erbschaftsteuer-freibetraege-steuersaetze",
+      "path": "data/erbschaftsteuer-freibetraege-steuersaetze.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Erbschaftsteuer-Freibeträge und Steuersätze (§§ 15, 16, 17, 19 ErbStG)",
+      "homepage": "https://www.moersbergertools.de/erbschaftsteuer-rechner/"
+    },
+    {
+      "name": "papierformate-din-pixel-300dpi",
+      "path": "data/papierformate-din-pixel-300dpi.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "DIN-Papierformate A0–A8 in Millimetern und Pixeln (72 / 150 / 300 DPI)",
+      "homepage": "https://www.moersbergertools.de/ratgeber/papierformate-in-pixel/"
+    },
+    {
+      "name": "pflegegrad-leistungen-sgb-xi",
+      "path": "data/pflegegrad-leistungen-sgb-xi.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Pflegegrad-Punkteschwellen (§ 15 SGB XI) und Leistungen 2026/2027",
+      "homepage": "https://www.moersbergertools.de/pflegegrad-rechner/"
+    },
+    {
+      "name": "dateigroessen-limits-email-messenger",
+      "path": "data/dateigroessen-limits-email-messenger.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Dateigrößen-Limits für E-Mail-Provider und Messenger (17 Dienste)",
+      "homepage": "https://www.moersbergertools.de/ratgeber/dateigroessen-limits-email-messenger/"
     }
   ]
 }

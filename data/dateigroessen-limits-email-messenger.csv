@@ -1,0 +1,18 @@
+kategorie,dienst,versandlimit_mb,sichere_dateigroesse_mb,tarif_hinweis,quelle_url,pruefdatum
+E-Mail,Gmail,25,18,Größere Dateien automatisch als Google-Drive-Link,https://support.google.com/mail/answer/6584?hl=de,2026-12-15
+E-Mail,Outlook.com (Internet-Konto),20,14,Anhang und E-Mail zusammen,https://support.microsoft.com/article/send-large-files-with-outlook-8c698842-b462-4a4c-8d53-5c5dd04f77ef,2026-12-15
+E-Mail,Outlook / Exchange (Firma Standard),10,7,Standardwert vom Administrator anpassbar,https://support.microsoft.com/article/send-large-files-with-outlook-8c698842-b462-4a4c-8d53-5c5dd04f77ef,2026-12-15
+E-Mail,GMX FreeMail,20,14,ProMail 50 MB / TopMail 100 MB,https://hilfe.gmx.net/email/schreiben-und-senden/dateianhang-hinzufuegen.html,2026-12-15
+E-Mail,WEB.DE FreeMail,20,14,Premium-Tarife bis 100 MB,https://web.de/blog/posts/anhaenge-verkleinern/564/,2026-12-15
+E-Mail,T-Online / Telekom,32,23,Link-Mail über Mediencenter bis 500 MB,https://www.telekom.de/hilfe/apps-dienste/e-mail/e-mail-center,2026-12-15
+E-Mail,Posteo,50,36,Versand und Empfang einheitlich,https://posteo.de/hilfe,2026-12-15
+E-Mail,Mailbox.org,100,73,Empfehlung unter 20 MB; darüber Drive Mail,https://kb.mailbox.org/,2026-12-15
+E-Mail,Proton Mail,25,18,Versand 25 MB / Empfang 50 MB,https://proton.me/support/email-attachments,2026-12-15
+E-Mail,iCloud Mail (Mail Drop),5120,5120,Mail Drop speichert 30 Tage (Gesamtlimit 1 TB),https://support.apple.com/en-us/108329,2026-12-15
+Messenger,WhatsApp,2048,2048,Je Datei (Ende-zu-Ende-verschlüsselt),https://blog.whatsapp.com/reactions-2gb-file-sharing-512-groups,2026-12-15
+Messenger,Telegram,2048,2048,Kostenlos 2 GB / Premium 4 GB je Datei,https://telegram.org/faq,2026-12-15
+Messenger,Signal,200,200,Je Anhang,https://support.signal.org/,2026-12-15
+Messenger,Threema,100,100,Je Datei im Originalzustand,https://threema.ch/de/faq,2026-12-15
+Messenger,Discord Free,20,20,Nitro Basic 50 MB / Nitro 1 GB / Server-Boost 50-100 MB,https://support.discord.com/,2026-12-15
+Team-Chat,Slack,1024,1024,Je Datei in allen Tarifen,https://slack.com/help,2026-12-15
+Team-Chat,Microsoft Teams,256000,256000,250 GB je Datei über SharePoint / OneDrive,https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams,2026-12-15

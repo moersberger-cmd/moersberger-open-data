@@ -1,0 +1,6 @@
+pflegegrad,punkte_ab,punkte_bis_unter,pflegegeld_eur_monat,pflegesachleistung_eur_monat,entlastungsbetrag_eur_monat,rechtsstand,rechtsgrundlage,pruefdatum
+1,12.5,27.0,0,0,131,2026-2027,§§ 15 45b SGB XI,2026-12-15
+2,27.0,47.5,347,796,131,2026-2027,§§ 15 36 37 45b SGB XI,2026-12-15
+3,47.5,70.0,599,1497,131,2026-2027,§§ 15 36 37 45b SGB XI,2026-12-15
+4,70.0,90.0,800,1859,131,2026-2027,§§ 15 36 37 45b SGB XI,2026-12-15
+5,90.0,100.1,990,2299,131,2026-2027,§§ 15 36 37 45b SGB XI,2026-12-15

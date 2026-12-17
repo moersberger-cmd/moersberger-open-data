@@ -1,0 +1,14 @@
+kategorie,verwandtschaft_oder_schwelle,steuerklasse,freibetrag_eur,steuersatz_klasse_1_pct,steuersatz_klasse_2_pct,steuersatz_klasse_3_pct,rechtsgrundlage,pruefdatum
+Freibetrag,Ehegatte / eingetragener Lebenspartner,I,500000,,,,§ 16 Abs. 1 Nr. 1 ErbStG,2026-12-15
+Freibetrag,Kind / Stiefkind / Kind verstorbener Kinder,I,400000,,,,§ 16 Abs. 1 Nr. 2 ErbStG,2026-12-15
+Freibetrag,Enkel (Eltern leben noch),I,200000,,,,§ 16 Abs. 1 Nr. 3 ErbStG,2026-12-15
+Freibetrag,Eltern und Großeltern (nur Erbfall),I,100000,,,,§ 16 Abs. 1 Nr. 4 ErbStG,2026-12-15
+Freibetrag,Eltern und Großeltern (Schenkung) sowie Geschwister / Neffen / Nichten,II,20000,,,,§ 16 Abs. 1 Nr. 5 ErbStG,2026-12-15
+Freibetrag,Alle übrigen Erwerber (z. B. unverheiratete Partner / Freunde),III,20000,,,,§ 16 Abs. 1 Nr. 7 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb bis 75.000 EUR,,,7,15,30,§ 19 Abs. 1 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb bis 300.000 EUR,,,11,20,30,§ 19 Abs. 1 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb bis 600.000 EUR,,,15,25,30,§ 19 Abs. 1 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb bis 6.000.000 EUR,,,19,30,30,§ 19 Abs. 1 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb bis 13.000.000 EUR,,,23,35,50,§ 19 Abs. 1 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb bis 26.000.000 EUR,,,27,40,50,§ 19 Abs. 1 ErbStG,2026-12-15
+Steuersatz,Steuerpflichtiger Erwerb über 26.000.000 EUR,,,30,43,50,§ 19 Abs. 1 ErbStG,2026-12-15
