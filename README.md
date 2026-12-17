@@ -1,10 +1,10 @@
 # MoersbergerIT Open Data (CC BY 4.0)
 
-27 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
+35 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
 
 Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rechner auf [moersbergerit.de](https://www.moersbergerit.de/rechner-einbetten.html#offene-daten), [moersbergertools.de/daten/](https://www.moersbergertools.de/daten/) und der Held-Web-Apps. Zur Quellenprüfung: [So prüfe ich](https://www.moersbergerit.de/so-pruefen-wir/).
 
-## Enthaltene Datensätze (27 CSV-Tabellen)
+## Enthaltene Datensätze (35 CSV-Tabellen)
 
 ### Arbeit, Soziales, Recht & Verträge
 
@@ -22,6 +22,7 @@ Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rec
 |---|---|---|
 | [`data/betrkv-betriebskosten-katalog-de.csv`](data/betrkv-betriebskosten-katalog-de.csv) | Alle 17 Betriebskostenarten nach § 2 BetrKV inkl. Standard-Verteilerschlüssel + nicht umlagefähige Posten (§ 1 Abs. 2 BetrKV) | [VermieterHeld](https://vermieterheld.moersbergerit.de/) · [VerwalterHeld](https://verwalterheld.moersbergerit.de/) |
 | [`data/kautionszinsen-bundesbank-reihe.csv`](data/kautionszinsen-bundesbank-reihe.csv) | 524 Monatswerte der Deutschen Bundesbank (Spareinlagen mit 3-monatiger Kündigungsfrist nach § 551 Abs. 3 BGB, ab 1983) | [Kautionszinsen-Rechner](https://www.moersbergerit.de/kautionszinsen-rechner/) · [VermieterHeld](https://vermieterheld.moersbergerit.de/) |
+| [`data/grunderwerbsteuer-kaufnebenkosten-bundeslaender-de.csv`](data/grunderwerbsteuer-kaufnebenkosten-bundeslaender-de.csv) | Aktuelle Grunderwerbsteuersätze aller 16 Bundesländer (3,5 % bis 6,5 %), Notar-/Grundbuch-Richtwerte und Makler-Halbteilung (§ 656c BGB) | [ImmoHeld](https://immoheld.moersbergerit.de/) · [VermieterHeld](https://vermieterheld.moersbergerit.de/) |
 
 ### Handwerk, Bau, Gewerbe & Vergabe
 
@@ -33,6 +34,11 @@ Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rec
 | [`data/druckdaten-preflight-richtwerte.csv`](data/druckdaten-preflight-richtwerte.csv) | Mindest-DPI je Betrachtungsabstand, Beschnittzugabe, Sicherheitsabstand und Farbraum für Druck & Werbetechnik | [FreigabeHeld](https://freigabeheld.moersbergerit.de/) |
 | [`data/vergabeschwellenwerte-eu-de-2026-2027.csv`](data/vergabeschwellenwerte-eu-de-2026-2027.csv) | EU-Schwellenwerte 2026/2027 netto für Bau-, Liefer-, Dienstleistungsaufträge, Sektoren und Konzessionen | [Zuschlag](https://zuschlag.moersbergerit.de/) |
 | [`data/e-rechnung-fristen-de-eu.csv`](data/e-rechnung-fristen-de-eu.csv) | E-Rechnung-Stichtage nach EN 16931 (§ 14 / § 27 Abs. 38 UStG, 800.000-€-Grenze 2027, EU-ViDA) | [E-Rechnung-Pflicht 2027](https://www.moersbergerit.de/artikel-e-rechnung-pflicht-2027.html) |
+| [`data/iso-2768-1-allgemeintoleranzen-cnc.csv`](data/iso-2768-1-allgemeintoleranzen-cnc.csv) | Allgemeintoleranzen für Längen-, Winkelmaße, Radien und Fasen (Klassen f, m, c, v nach DIN ISO 2768-1) | [FertigungsHeld](https://fertigungsheld.moersbergerit.de/) |
+| [`data/gastro-getraenke-schankmasse-einheiten-de.csv`](data/gastro-getraenke-schankmasse-einheiten-de.csv) | Nennfüllmengen, Schankmaße, Gebindegrößen (Flaschen & KEG) und Inventur-Messmethoden (MessEG / FertigPackV) | [InventurHeld](https://inventurheld.moersbergerit.de/) |
+| [`data/uebergabeprotokoll-pruefpunkte-betrieb.csv`](data/uebergabeprotokoll-pruefpunkte-betrieb.csv) | Pflichtfelder und Rückgabe-Prüfpunkte für Schlüssel, IT-Geräte, Werkzeug, Fahrzeuge und PSA inkl. Rechtsrahmen | [ÜbergabeHeld](https://uebergabeheld.moersbergerit.de/) |
+| [`data/gutschein-stempelkarte-fristen-recht-de.csv`](data/gutschein-stempelkarte-fristen-recht-de.csv) | Verjährung (§§ 195, 199 BGB), Einzweck-/Mehrzweckgutschein (§ 3 Abs. 13–15 UStG) und Datenschutz-Grundregeln | [TreueHeld](https://treueheld.moersbergerit.de/) |
+| [`data/pferd-hufbearbeitung-dokumentation-intervalle.csv`](data/pferd-hufbearbeitung-dokumentation-intervalle.csv) | Bearbeitungsarten, typische Intervalle (Wochen), Dokumentationsfelder und Rechtsrahmen (HufBeschlG) | [HufHeld](https://hufheld.moersbergerit.de/) |
 
 ### IT, Banking, Codes & Alltag
 
@@ -44,6 +50,8 @@ Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rec
 | [`data/ipv4-subnetze-cidr-rfc-4632.csv`](data/ipv4-subnetze-cidr-rfc-4632.csv) | IPv4-CIDR-Subnetze (/8 bis /32) mit Subnetzmaske und nutzbaren Hosts nach RFC 4632 | [Subnetz-Rechner](https://www.moersbergerit.de/subnetz-rechner/) |
 | [`data/iana-standardports-web-mail-netzwerk.csv`](data/iana-standardports-web-mail-netzwerk.csv) | IANA-Standardports (TCP/UDP) für Web, E-Mail und Netzwerkdienste | [Portnummern-Suche](https://www.moersbergerit.de/portnummern/) |
 | [`data/passbild-masse-laender.csv`](data/passbild-masse-laender.csv) | Passbild- und Visum-Maße für 46 Länder (Breite, Höhe, Gesichtshöhe, Hintergrund) | [Passbild-Maße weltweit](https://www.moersbergerit.de/passbild-masse/) |
+| [`data/email-authentifizierung-spf-dkim-dmarc-rfc.csv`](data/email-authentifizierung-spf-dkim-dmarc-rfc.csv) | DNS-Record-Typen, Tags und Policy-Werte für SPF (RFC 7208), DKIM (RFC 6376), DMARC (RFC 7489), MTA-STS & BIMI | [DMARC-Checker](https://dmarc.moersbergerit.de/) · [MailCheck](https://mailcheck.moersbergerit.de/) · [SealedInbox](https://sealedinbox.eu/) |
+| [`data/kmk-notenpunkte-schulnoten-de.csv`](data/kmk-notenpunkte-schulnoten-de.csv) | Amtliche KMK-Notenpunkte-Skala (15 bis 0 Punkte ↔ Noten 1+ bis 6) für die gymnasiale Oberstufe | [TafelHeld](https://tafelheld.moersbergerit.de/) |
 
 ### Büro, Steuern, Papierformate & Pflege (MoersbergerTools)
 

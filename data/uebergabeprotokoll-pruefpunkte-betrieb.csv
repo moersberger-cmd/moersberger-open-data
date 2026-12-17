@@ -1,0 +1,9 @@
+kategorie,gegenstand,pflichtfelder_uebergabe,pruefpunkte_rueckgabe,rechtsgrundlage_oder_zweck
+Schlüssel & Zutritt,Schließanlagenschlüssel / Generalschlüssel,"Schlüsselnummer, Schließanlage, Stückzahl, Sicherungskarten-Referenz","Vollständigkeit, keine ungenehmigten Nachschlüssel, unbeschädigter Bart",§ 611a / § 985 BGB (Herausgabe- & Schadensersatznachweis)
+Schlüssel & Zutritt,Transponder / Chipkarte / Zutritts-Badge,"Seriennummer, Zutrittsprofil, Ausgabedatum","Funktionsprüfung, Sperrung im Zutrittssystem bei Verlust",Datenschutz & Zutrittskontrolle (Art. 32 DSGVO)
+IT & Mobilgeräte,Firmenhandy / Tablet,"Hersteller, Modell, IMEI/Seriennummer, SIM/eSIM, Zubehör (Ladekabel/Hülle)","Display/Gehäuse, Entsperrung (MDM/Apple-ID/FRP entfernt), Rücksetzen",Art. 32 DSGVO / Nachweis Arbeitsmittel
+IT & Mobilgeräte,Laptop / Notebook,"Modell, Seriennummer, Inventarnummer, Netzteil, Dockingstation","Zustand Gehäuse/Display, Zubehör vollständig, Datenlöschung/BitLocker",Art. 32 DSGVO / Nachweis Arbeitsmittel
+Werkzeug & Maschinen,Elektrowerkzeug / Messgerät,"Hersteller, Typ, Seriennummer, Akku/Ladegerät, Koffer, Prüfplakette","Funktionstest, Vollständigkeit Zubehör, sichtbare Schäden, DGUV-V3-Frist",DGUV Vorschrift 3 / BetrSichV
+Fahrzeuge,Firmenwagen / Transporter,"Kennzeichen, Kilometerstand, Tankfüllstand, Fahrzeugschein, Tankkarte, Schlüsselzahl","Vorschäden-Skizze, Reifen/Profil, Warnweste/Verbandkasten, Sauberkeit",Fuhrpark-Haftung & Halterverantwortung (§ 21 StVG)
+Arbeitsschutz (PSA),Persönliche Schutzausrüstung (Schuhe/Helm/Gurt),"Typ, Größe, Ausgabedatum, Unterweisung bestätigt","Prüfung auf Beschädigung, Austauschintervall, Rückgabe bei Austritt",DGUV Vorschrift 1 (§§ 29–31) / PSA-BV
+Verein & Ehrenamt,Vereinsausrüstung / Trikotsatz / Kasse,"Bezeichnung, Stückzahl, Kassenstand bei Übergabe, Verantwortliche Person","Vollständigkeit, Kassenprüfung/Belege, Zustand",Vereinsordnung / § 27 BGB (Rechenschaftspflicht)

@@ -1,0 +1,8 @@
+instrument,regelbereich,gesetzliche_regel_de,rechtsgrundlage,praxishinweis
+Wertgutschein (entgeltlich),Verjährungsfrist,3 Jahre ab Ende des Kalenderjahres der Ausstellung,§§ 195 199 BGB,Eine Verkürzung in AGB unter die gesetzliche Frist ist regelmäßig unwirksam (§ 307 BGB)
+Wertgutschein (entgeltlich),Umsatzsteuer (Mehrzweckgutschein),Umsatzsteuer entsteht erst bei Einlösung wenn Leistung/Steuersatz vorab nicht feststeht,§ 3 Abs. 15 UStG,Typisch für gemischte Sortimente (7 % und 19 % USt)
+Wertgutschein (entgeltlich),Umsatzsteuer (Einzweckgutschein),Umsatzsteuer entsteht bereits beim Verkauf wenn Leistungsort und Steuersatz feststehen,§ 3 Abs. 14 UStG,Typisch für einheitlichen Steuersatz (z. B. reiner Friseur- oder Gastronomie-Gutschein)
+Wertgutschein (entgeltlich),Barauszahlung / Restwert,Kein allgemeiner Anspruch auf Barauszahlung; Teileinlösung und Restgutschein üblich,§ 807 BGB / Rechtsprechung,Restbeträge sollten klar dokumentiert oder gutgeschrieben werden
+Aktions- oder Rabattgutschein (unentgeltlich),Gültigkeitsdauer,Kurze Befristung zulässig sofern eindeutig und transparent angegeben,§ 307 BGB / UWG,Ablaufdatum und Einlösebedingungen direkt auf dem Coupon nennen
+Digitale Stempelkarte / Treuekarte,Datenschutz (ohne App-Zwang),Datensparsame Umsetzung ohne Pflichtkonto reduziert Einwilligungs- und Löschaufwand,Art. 5 Abs. 1 lit. c DSGVO,Anonyme Token/QR-Codes vermeiden unnötige personenbezogene Daten
+Zehnerkarte / Prepaid-Guthaben,Verjährung & Übertragbarkeit,Regelverjährung 3 Jahre zum Jahresende; Inhaberkarten grundsätzlich übertragbar,§§ 195 199 807 BGB,Abweichende Personenbindung muss vor Kauf klar vereinbart sein

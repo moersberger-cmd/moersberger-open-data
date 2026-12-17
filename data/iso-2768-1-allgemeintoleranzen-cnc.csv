@@ -1,0 +1,17 @@
+massart,nennmassbereich_mm,klasse_f_fein,klasse_m_mittel,klasse_c_grob,klasse_v_sehr_grob,einheit,norm
+Längenmaße,0.5 bis 3,±0.05,±0.1,±0.2,,mm,DIN ISO 2768-1
+Längenmaße,über 3 bis 6,±0.05,±0.1,±0.3,±0.5,mm,DIN ISO 2768-1
+Längenmaße,über 6 bis 30,±0.1,±0.2,±0.5,±1.0,mm,DIN ISO 2768-1
+Längenmaße,über 30 bis 120,±0.15,±0.3,±0.8,±1.5,mm,DIN ISO 2768-1
+Längenmaße,über 120 bis 400,±0.2,±0.5,±1.2,±2.5,mm,DIN ISO 2768-1
+Längenmaße,über 400 bis 1000,±0.3,±0.8,±2.0,±4.0,mm,DIN ISO 2768-1
+Längenmaße,über 1000 bis 2000,±0.5,±1.2,±3.0,±6.0,mm,DIN ISO 2768-1
+Längenmaße,über 2000 bis 4000,,±2.0,±4.0,±8.0,mm,DIN ISO 2768-1
+Radien und Fasen,0.5 bis 3,±0.2,±0.2,±0.4,±0.4,mm,DIN ISO 2768-1
+Radien und Fasen,über 3 bis 6,±0.5,±0.5,±1.0,±1.0,mm,DIN ISO 2768-1
+Radien und Fasen,über 6,±1.0,±1.0,±2.0,±2.0,mm,DIN ISO 2768-1
+Winkelmaße (kürzerer Schenkel),bis 10,±1°00',±1°00',±1°30',±3°00',Grad/Min,DIN ISO 2768-1
+Winkelmaße (kürzerer Schenkel),über 10 bis 50,±0°30',±0°30',±1°00',±2°00',Grad/Min,DIN ISO 2768-1
+Winkelmaße (kürzerer Schenkel),über 50 bis 120,±0°20',±0°20',±0°30',±1°00',Grad/Min,DIN ISO 2768-1
+Winkelmaße (kürzerer Schenkel),über 120 bis 400,±0°10',±0°10',±0°15',±0°30',Grad/Min,DIN ISO 2768-1
+Winkelmaße (kürzerer Schenkel),über 400,±0°05',±0°05',±0°10',±0°20',Grad/Min,DIN ISO 2768-1

@@ -1,7 +1,7 @@
 {
   "name": "moersberger-open-data",
   "title": "MoersbergerIT Offene Referenz-Datensätze (DE/EU, CC BY 4.0)",
-  "description": "27 geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Sozialversicherung, BetrKV, ArbZG, Kündigungs- & Widerspruchsfristen, Pflegeleistungen SGB XI, Bau-Prüfprotokolle, HACCP, Druckdaten, EU-Vergabeschwellenwerte, E-Rechnung, IBAN, Passbild, QR, GiroCode, IPv4-CIDR, IANA-Ports, Verpflegungsmehraufwand, Aufbewahrungsfristen, Erbschaftsteuer, DIN-Papierformate, E-Mail-Dateigrößen-Limits und Duftzwilling-Preisindex.",
+  "description": "35 geprüfte, maschinenlesbare CSV-Referenztabellen für Deutschland und die EU: Sozialversicherung, BetrKV, ArbZG, Kündigungs- & Widerspruchsfristen, Pflegeleistungen SGB XI, Bau-Prüfprotokolle, HACCP, Druckdaten, EU-Vergabeschwellenwerte, E-Rechnung, Grunderwerbsteuer, ISO 2768-1 CNC-Toleranzen, KMK-Notenpunkte, Gastro-Schankmaße, Übergabeprotokolle, Gutscheinrecht, Hufbearbeitung, E-Mail-Authentifizierung (SPF/DKIM/DMARC), IBAN, Passbild, QR, GiroCode, IPv4-CIDR, IANA-Ports, Verpflegungsmehraufwand, Aufbewahrungsfristen, Erbschaftsteuer, DIN-Papierformate, E-Mail-Dateigrößen-Limits und Duftzwilling-Preisindex.",
   "homepage": "https://www.moersbergerit.de/rechner-einbetten.html#offene-daten",
   "licenses": [
     {
@@ -233,6 +233,70 @@
       "mediatype": "text/csv",
       "title": "Dateigrößen-Limits für E-Mail-Provider und Messenger (17 Dienste)",
       "homepage": "https://www.moersbergertools.de/ratgeber/dateigroessen-limits-email-messenger/"
+    },
+    {
+      "name": "grunderwerbsteuer-kaufnebenkosten-bundeslaender-de",
+      "path": "data/grunderwerbsteuer-kaufnebenkosten-bundeslaender-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Grunderwerbsteuer & Kaufnebenkosten aller 16 Bundesländer (DE)",
+      "homepage": "https://immoheld.moersbergerit.de/"
+    },
+    {
+      "name": "iso-2768-1-allgemeintoleranzen-cnc",
+      "path": "data/iso-2768-1-allgemeintoleranzen-cnc.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "DIN ISO 2768-1 Allgemeintoleranzen für CNC und Metallbau",
+      "homepage": "https://fertigungsheld.moersbergerit.de/"
+    },
+    {
+      "name": "kmk-notenpunkte-schulnoten-de",
+      "path": "data/kmk-notenpunkte-schulnoten-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "KMK-Notenpunkte-Skala (15–0 Punkte) und Schulnoten Deutschland",
+      "homepage": "https://tafelheld.moersbergerit.de/"
+    },
+    {
+      "name": "gastro-getraenke-schankmasse-einheiten-de",
+      "path": "data/gastro-getraenke-schankmasse-einheiten-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Gastronomie-Nennfüllmengen, Schankmaße und Gebindeeinheiten (MessEG / FertigPackV)",
+      "homepage": "https://inventurheld.moersbergerit.de/"
+    },
+    {
+      "name": "uebergabeprotokoll-pruefpunkte-betrieb",
+      "path": "data/uebergabeprotokoll-pruefpunkte-betrieb.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Betriebliche Übergabeprotokolle: Pflichtfelder und Rückgabe-Prüfpunkte",
+      "homepage": "https://uebergabeheld.moersbergerit.de/"
+    },
+    {
+      "name": "gutschein-stempelkarte-fristen-recht-de",
+      "path": "data/gutschein-stempelkarte-fristen-recht-de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Gutschein-, Stempelkarten- und Verjährungsrecht Deutschland (BGB / UStG)",
+      "homepage": "https://treueheld.moersbergerit.de/"
+    },
+    {
+      "name": "pferd-hufbearbeitung-dokumentation-intervalle",
+      "path": "data/pferd-hufbearbeitung-dokumentation-intervalle.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Hufbearbeitung beim Pferd: Bearbeitungsarten, Intervalle und HufBeschlG",
+      "homepage": "https://hufheld.moersbergerit.de/"
+    },
+    {
+      "name": "email-authentifizierung-spf-dkim-dmarc-rfc",
+      "path": "data/email-authentifizierung-spf-dkim-dmarc-rfc.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "E-Mail-Authentifizierung: SPF, DKIM, DMARC, MTA-STS und BIMI (RFC-Referenz)",
+      "homepage": "https://dmarc.moersbergerit.de/"
     }
   ]
 }

@@ -1,0 +1,17 @@
+bundesland,kuerzel,grunderwerbsteuer_prozent,notar_grundbuch_richtwert_prozent,makler_regelung,gueltig_seit,quelle
+Baden-Württemberg,BW,5.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2011-11-05,Landesgesetz BW / GrEStG
+Bayern,BY,3.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),1998-01-01,GrEStG § 11
+Berlin,BE,6.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2014-01-01,Landesgesetz BE / GrEStG
+Brandenburg,BB,6.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2015-07-01,Landesgesetz BB / GrEStG
+Bremen,HB,5.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2025-07-01,Bremisches GrESt-Gesetz
+Hamburg,HH,5.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2023-01-01,Hamburgisches GrESt-Gesetz
+Hessen,HE,6.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2014-08-01,Hessisches GrESt-Gesetz
+Mecklenburg-Vorpommern,MV,6.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2019-07-01,Landesgesetz MV / GrEStG
+Niedersachsen,NI,5.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2014-01-01,Niedersächsisches GrESt-Gesetz
+Nordrhein-Westfalen,NW,6.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2015-01-01,Landesgesetz NRW / GrEStG
+Rheinland-Pfalz,RP,5.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2012-03-01,Landesgesetz RP / GrEStG
+Saarland,SL,6.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2015-01-01,Landesgesetz SL / GrEStG
+Sachsen,SN,5.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2023-01-01,Sächsisches GrESt-Gesetz
+Sachsen-Anhalt,ST,5.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2012-03-01,Landesgesetz ST / GrEStG
+Schleswig-Holstein,SH,6.5,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2014-01-01,Landesgesetz SH / GrEStG
+Thüringen,TH,5.0,2.0,Halbteilung bei Wohnimmobilien (§ 656c BGB),2024-01-01,Thüringer GrESt-Gesetz

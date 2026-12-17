@@ -1,0 +1,17 @@
+kategorie,gebinde_oder_glas,nennfuellmenge_ml,standard_ausschank_ml,rechnerische_portionen,inventur_methode,rechtsgrundlage
+Spirituosen (Standardflasche),Flasche 0.70 l,700,20,35,Wiegen (Brutto minus Tara),MessEG / FertigPackV
+Spirituosen (Standardflasche),Flasche 0.70 l,700,40,17.5,Wiegen (Brutto minus Tara),MessEG / FertigPackV
+Spirituosen (Barflasche),Flasche 1.00 l,1000,20,50,Wiegen (Brutto minus Tara),MessEG / FertigPackV
+Spirituosen (Barflasche),Flasche 1.00 l,1000,40,25,Wiegen (Brutto minus Tara),MessEG / FertigPackV
+Wein / Schaumwein,Flasche 0.75 l,750,100,7.5,Wiegen oder Füllstandsskala,MessEG / FertigPackV
+Wein / Schaumwein,Flasche 0.75 l,750,200,3.75,Wiegen oder Füllstandsskala,MessEG / FertigPackV
+Wein (Literflasche),Flasche 1.00 l,1000,200,5,Wiegen oder Füllstandsskala,MessEG / FertigPackV
+Wein (Literflasche),Flasche 1.00 l,1000,250,4,Wiegen oder Füllstandsskala,MessEG / FertigPackV
+Fassbier (KEG klein),KEG 30 l,30000,300,100,Wiegen (KEG-Tara) oder Durchflusszähler,MessEG / Eichrecht
+Fassbier (KEG klein),KEG 30 l,30000,500,60,Wiegen (KEG-Tara) oder Durchflusszähler,MessEG / Eichrecht
+Fassbier (KEG groß),KEG 50 l,50000,300,166.7,Wiegen (KEG-Tara) oder Durchflusszähler,MessEG / Eichrecht
+Fassbier (KEG groß),KEG 50 l,50000,500,100,Wiegen (KEG-Tara) oder Durchflusszähler,MessEG / Eichrecht
+Flaschenbier / AfG,Flasche 0.33 l (Kiste 24),7920,330,24,Stückzählung (Kiste + Einzelflaschen),MessEG / FertigPackV
+Flaschenbier / AfG,Flasche 0.50 l (Kiste 20),10000,500,20,Stückzählung (Kiste + Einzelflaschen),MessEG / FertigPackV
+Softdrinks / Säfte (Ausschank),Flasche 1.00 l,1000,200,5,Stückzählung + angebrochene Flaschen,MessEG / FertigPackV
+Softdrinks / Säfte (Ausschank),Flasche 1.00 l,1000,400,2.5,Stückzählung + angebrochene Flaschen,MessEG / FertigPackV

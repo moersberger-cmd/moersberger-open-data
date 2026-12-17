@@ -1,0 +1,14 @@
+standard,dns_record_name,dns_record_typ,tag_oder_mechanismus,werte_beispiel,bedeutung,spezifikation
+SPF,@ (Root-Domain),TXT,v=spf1,v=spf1,Versionskennung am Anfang jedes SPF-Records,RFC 7208
+SPF,@ (Root-Domain),TXT,include / a / mx / ptr / exists / redirect,include:_spf.example.de,DNS-Lookup-Mechanismen (hartes Limit: maximal 10 DNS-Lookups je Prüfung),RFC 7208 § 4.6.4
+SPF,@ (Root-Domain),TXT,-all (Hardfail),v=spf1 include:_spf.example.de -all,Nicht aufgeführte Absender-IPs strikt ablehnen (Fail),RFC 7208
+SPF,@ (Root-Domain),TXT,~all (Softfail),v=spf1 include:_spf.example.de ~all,Nicht aufgeführte Absender-IPs als verdächtig markieren (Softfail),RFC 7208
+DKIM,<selector>._domainkey,TXT,v=DKIM1; k=rsa; p=...,p=MIIBIjANBgkqh...,Öffentlicher Schlüssel zur kryptografischen Prüfung der E-Mail-Signatur (RSA >= 2048 Bit oder Ed25519),RFC 6376 / RFC 8463
+DMARC,_dmarc,TXT,p=none,v=DMARC1; p=none; rua=mailto:dmarc@example.de,Monitoring-Modus ohne Ablehnung; nur Berichte sammeln,RFC 7489
+DMARC,_dmarc,TXT,p=quarantine,v=DMARC1; p=quarantine; pct=100,Fehlgeschlagene Mails in den Spam-/Quarantäne-Ordner verschieben,RFC 7489
+DMARC,_dmarc,TXT,p=reject,v=DMARC1; p=reject; adkim=s; aspf=s,Fehlgeschlagene Mails direkt am Empfangsserver abweisen (höchster Schutz gegen Spoofing),RFC 7489
+DMARC,_dmarc,TXT,adkim / aspf,r (relaxed) oder s (strict),Alignment-Modus zwischen Header-From-Domain und DKIM-d=-Domain bzw. SPF-MailFrom-Domain,RFC 7489
+DMARC,_dmarc,TXT,rua / ruf,rua=mailto:dmarc@example.de,Zieladressen für aggregierte (rua) und forensische (ruf) DMARC-Berichte,RFC 7489
+MTA-STS,_mta-sts,TXT,v=STSv1; id=...,v=STSv1; id=20261217,Erzwingt TLS-Transportverschlüsselung für eingehende E-Mails gemäß Policy-Datei unter /.well-known/mta-sts.txt,RFC 8461
+TLS-RPT,_smtp._tls,TXT,v=TLSRPTv1; rua=...,v=TLSRPTv1; rua=mailto:tlsrpt@example.de,Empfang von Berichten über fehlgeschlagene SMTP-TLS-Verbindungen,RFC 8460
+BIMI,default._bimi,TXT,v=BIMI1; l=...; a=...,v=BIMI1; l=https://example.de/logo.svg,Anzeige des Markenlogos im Posteingang (setzt DMARC p=quarantine oder p=reject voraus),BIMI Spec

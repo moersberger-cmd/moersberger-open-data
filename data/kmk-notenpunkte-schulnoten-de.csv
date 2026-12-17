@@ -1,0 +1,17 @@
+notenpunkte,note_tendenz,note_dezimal,notenstufe_wort,bedeutung_kmk,quelle
+15,1+,0.7,sehr gut,Leistung entspricht den Anforderungen in besonderem Maße (obere Tendenz),KMK-Vereinbarung Sekundarstufe II
+14,1,1.0,sehr gut,Leistung entspricht den Anforderungen in besonderem Maße,KMK-Vereinbarung Sekundarstufe II
+13,1-,1.3,sehr gut,Leistung entspricht den Anforderungen in besonderem Maße (untere Tendenz),KMK-Vereinbarung Sekundarstufe II
+12,2+,1.7,gut,Leistung entspricht den Anforderungen voll (obere Tendenz),KMK-Vereinbarung Sekundarstufe II
+11,2,2.0,gut,Leistung entspricht den Anforderungen voll,KMK-Vereinbarung Sekundarstufe II
+10,2-,2.3,gut,Leistung entspricht den Anforderungen voll (untere Tendenz),KMK-Vereinbarung Sekundarstufe II
+9,3+,2.7,befriedigend,Leistung entspricht den Anforderungen im Allgemeinen (obere Tendenz),KMK-Vereinbarung Sekundarstufe II
+8,3,3.0,befriedigend,Leistung entspricht den Anforderungen im Allgemeinen,KMK-Vereinbarung Sekundarstufe II
+7,3-,3.3,befriedigend,Leistung entspricht den Anforderungen im Allgemeinen (untere Tendenz),KMK-Vereinbarung Sekundarstufe II
+6,4+,3.7,ausreichend,Leistung weist Mängel auf entspricht aber im Ganzen noch den Anforderungen (obere Tendenz),KMK-Vereinbarung Sekundarstufe II
+5,4,4.0,ausreichend,Leistung weist Mängel auf entspricht aber im Ganzen noch den Anforderungen,KMK-Vereinbarung Sekundarstufe II
+4,4-,4.3,ausreichend (Unterkurs),Leistung weist Mängel auf (gilt in der Oberstufe als Defizit/Unterkurs),KMK-Vereinbarung Sekundarstufe II
+3,5+,4.7,mangelhaft,Leistung entspricht den Anforderungen nicht lässt aber Grundkenntnisse erkennen (obere Tendenz),KMK-Vereinbarung Sekundarstufe II
+2,5,5.0,mangelhaft,Leistung entspricht den Anforderungen nicht lässt aber Grundkenntnisse erkennen,KMK-Vereinbarung Sekundarstufe II
+1,5-,5.3,mangelhaft,Leistung entspricht den Anforderungen nicht lässt aber Grundkenntnisse erkennen (untere Tendenz),KMK-Vereinbarung Sekundarstufe II
+0,6,6.0,ungenügend,Leistung entspricht den Anforderungen nicht und Grundkenntnisse sind sehr lückenhaft (Kurs nicht belegt),KMK-Vereinbarung Sekundarstufe II
