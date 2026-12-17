@@ -1,10 +1,10 @@
 # MoersbergerIT Open Data (CC BY 4.0)
 
-19 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
+21 geprüfte, maschinenlesbare CSV-Referenzdatensätze für Deutschland und die EU. Frei nutzbar für eigene Rechner, Redaktionen, Forschung, Apps und Automatisierungen unter **CC BY 4.0**.
 
 Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rechner auf [moersbergerit.de](https://www.moersbergerit.de/rechner-einbetten.html#offene-daten) und der Held-Web-Apps. Zur Quellenprüfung: [So prüfe ich](https://www.moersbergerit.de/so-pruefen-wir/).
 
-## Enthaltene Datensätze (19 CSV-Tabellen)
+## Enthaltene Datensätze (21 CSV-Tabellen)
 
 ### Arbeit, Soziales, Recht & Verträge
 
@@ -45,6 +45,13 @@ Alle Tabellen stammen aus dem laufenden Datenbestand der kostenlosen Browser-Rec
 | [`data/iana-standardports-web-mail-netzwerk.csv`](data/iana-standardports-web-mail-netzwerk.csv) | IANA-Standardports (TCP/UDP) für Web, E-Mail und Netzwerkdienste | [Portnummern-Suche](https://www.moersbergerit.de/portnummern/) |
 | [`data/passbild-masse-laender.csv`](data/passbild-masse-laender.csv) | Passbild- und Visum-Maße für 46 Länder (Breite, Höhe, Gesichtshöhe, Hintergrund) | [Passbild-Maße weltweit](https://www.moersbergerit.de/passbild-masse/) |
 
+### Verbraucher & Produktvergleiche (MoersbergerGuide)
+
+| Datei | Inhalt | Interaktive Anwendung / Rechner |
+|---|---|---|
+| [`data/duftzwillinge-preisindex.csv`](data/duftzwillinge-preisindex.csv) | Einzeldaten zu geprüften Parfum-Dupes (Duftzwillingen) in Deutschland: Marke, Händlertyp, Füllmenge, Preis je 100 ml, Prüfdatum und Vergleich zum Originalpreis | [Duftzwilling-Preisindex](https://www.moersbergerguide.de/duftzwillinge/preisindex/) · [Dupe-Finder](https://www.moersbergerguide.de/duftzwillinge/dupe-finder/) |
+| [`data/duftzwillinge-preisindex-zusammenfassung.csv`](data/duftzwillinge-preisindex-zusammenfassung.csv) | Aggregierte Mediane, Min/Max sowie 25.- und 75.-Perzentile je 100 ml nach Dupe-Marke, Händlertyp und Duftfamilie | [Duftzwilling-Preisindex](https://www.moersbergerguide.de/duftzwillinge/preisindex/) · [Flakon-Rechner (einbettbar)](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/) |
+
 ## Weitere Web-Anwendungen aus dem gleichen Haus
 
 Neben den oben direkt verknüpften Rechnern betreibt MoersbergerIT folgende eigenständige Fach-Apps auf Servern in Deutschland:
@@ -52,7 +59,8 @@ Neben den oben direkt verknüpften Rechnern betreibt MoersbergerIT folgende eige
 - **Handwerk & Betrieb:** [FertigungsHeld](https://fertigungsheld.moersbergerit.de/) (CNC-/Werkstatt-Kapazitätsplanung) · [HufHeld](https://hufheld.moersbergerit.de/) (Hufschmied-Touren & Kunden) · [ÜbergabeHeld](https://uebergabeheld.moersbergerit.de/) (Schlüssel- & Geräteübergabe) · [InventurHeld](https://inventurheld.moersbergerit.de/) (Gastro-Inventur) · [TreueHeld](https://treueheld.moersbergerit.de/) (QR-Stempelkarte)
 - **Immobilien & Alltag:** [ImmoHeld](https://immoheld.moersbergerit.de/) (Privatverkauf ohne Makler) · [TafelHeld](https://tafelheld.moersbergerit.de/) (Digitale Tafel für Schulen) · [Näher](https://naeher.moersbergerit.de/) (Gespräche zu zweit)
 - **E-Mail & Sicherheit:** [MailCheck](https://mailcheck.moersbergerit.de/) (Wegwerf-E-Mail-Prüfung mit freier JSON-API) · [DMARC-Checker](https://dmarc.moersbergerit.de/) · [SealedInbox](https://sealedinbox.eu/) (Wegwerf-Postfach & Einmal-Notiz)
-- **Einbettbare Rechner:** [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html) (7 werbefreie iframe-Rechner ohne Tracking)
+- **Einbettbare Rechner:** [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html) (7 werbefreie iframe-Rechner ohne Tracking) · [Flakon-Rechner (Embed)](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/#einbetten-h)
+- **Produktvergleiche & Werkzeuge:** [MoersbergerGuide](https://www.moersbergerguide.de/) (Duftzwilling-Vergleiche & Preisindex) · [MoersbergerTools](https://www.moersbergertools.de/) · [MoersbergerSport](https://www.moersbergersport.de/)
 
 ## Lizenz & Zitierhinweis
 

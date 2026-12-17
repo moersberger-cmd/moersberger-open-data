@@ -169,6 +169,22 @@
       "mediatype": "text/csv",
       "title": "EU-Vergabeschwellenwerte 2026/2027 für öffentliche Aufträge",
       "homepage": "https://zuschlag.moersbergerit.de/"
+    },
+    {
+      "name": "duftzwillinge-preisindex",
+      "path": "data/duftzwillinge-preisindex.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Duftzwilling-Preisindex Deutschland (Einzeldaten je 100 ml, Stand 12/2026)",
+      "homepage": "https://www.moersbergerguide.de/duftzwillinge/preisindex/"
+    },
+    {
+      "name": "duftzwillinge-preisindex-zusammenfassung",
+      "path": "data/duftzwillinge-preisindex-zusammenfassung.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Duftzwilling-Preisindex Deutschland (Mediane & Perzentile nach Marke, Händlertyp und Duftfamilie)",
+      "homepage": "https://www.moersbergerguide.de/duftzwillinge/preisindex/"
     }
   ]
 }
