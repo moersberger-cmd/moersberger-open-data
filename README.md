@@ -81,6 +81,15 @@ Neben den oben direkt verknüpften Rechnern betreibt MoersbergerIT folgende eige
 - **Einbettbare Rechner:** [moersbergertools.de/einbinden/](https://www.moersbergertools.de/einbinden/) (79 werbefreie iframe-Werkzeuge ohne Tracking) · [moersbergerit.de/rechner-einbetten.html](https://www.moersbergerit.de/rechner-einbetten.html) (7 werbefreie iframe-Rechner) · [Flakon-Rechner (Embed)](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/#einbetten-h)
 - **Produktvergleiche & Werkzeuge:** [MoersbergerTools](https://www.moersbergertools.de/) ([Offene Daten](https://www.moersbergertools.de/daten/)) · [MoersbergerGuide](https://www.moersbergerguide.de/) (Duftzwilling-Vergleiche & Preisindex) · [MoersbergerSport](https://www.moersbergersport.de/)
 
+## Spiegel & Zitierbare Archive (Zenodo DOI, Kaggle & Hugging Face)
+
+| Themen-Cluster | Zenodo (DOI) | Kaggle Dataset | Hugging Face Dataset |
+|---|---|---|---|
+| **Handwerk, Bau, CNC & Vergabe** (7 CSVs) | [10.5281/zenodo.25341210](https://doi.org/10.5281/zenodo.25341210) | [deutsche-handwerk-bau-and-cnc-daten-122026](https://www.kaggle.com/datasets/moersbergerit/deutsche-handwerk-bau-and-cnc-daten-122026) | [deutsche-handwerk-bau-cnc-daten](https://huggingface.co/datasets/moersbergerit/deutsche-handwerk-bau-cnc-daten) |
+| **Immobilien & Vermietung** (3 CSVs) | [10.5281/zenodo.25341214](https://doi.org/10.5281/zenodo.25341214) | [deutsche-immobilien-and-vermietung-daten-122026](https://www.kaggle.com/datasets/moersbergerit/deutsche-immobilien-and-vermietung-daten-122026) | [deutsche-immobilien-vermietung-daten](https://huggingface.co/datasets/moersbergerit/deutsche-immobilien-vermietung-daten) |
+| **Arbeitszeit, Fristen, Soziales & Pflege** (5 CSVs) | [10.5281/zenodo.25341216](https://doi.org/10.5281/zenodo.25341216) | [deutsche-arbeitszeit-fristen-and-pflege-2026](https://www.kaggle.com/datasets/moersbergerit/deutsche-arbeitszeit-fristen-and-pflege-2026) | [deutsche-arbeitszeit-fristen-soziales](https://huggingface.co/datasets/moersbergerit/deutsche-arbeitszeit-fristen-soziales) |
+| **Betrieb, Gastro, Schule & E-Mail-Sicherheit** (6 CSVs) | [10.5281/zenodo.25341220](https://doi.org/10.5281/zenodo.25341220) | [betrieb-gastro-schule-and-e-mail-daten-2026](https://www.kaggle.com/datasets/moersbergerit/betrieb-gastro-schule-and-e-mail-daten-2026) | [deutsche-betrieb-gastro-schule-email-daten](https://huggingface.co/datasets/moersbergerit/deutsche-betrieb-gastro-schule-email-daten) |
+
 ## Lizenz & Zitierhinweis
 
 Alle CSV-Dateien stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Die gesetzlichen und technischen Tabellen sind unverbindliche Orientierungshilfen und ersetzen keine Rechts-, Steuer- oder Fachberatung.
